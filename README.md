@@ -5,7 +5,7 @@ partir de **un archivo DXF** en el que cada planta está definida como
 **bloque**, con muros, puertas y ventanas paramétricas, forjados, falsos
 techos, suelos, escaleras, mobiliario y mediciones.
 
-**Versión actual: 0.11.0** (constante `VERSION` en `edificio_plantas_dxf.py`).
+**Versión actual: 0.11.1** (constante `VERSION` en `edificio_plantas_dxf.py`).
 
 ## Cómo se dibuja el DXF
 
@@ -58,6 +58,7 @@ aplica al momento; los pasos seguidos cuentan como uno de deshacer.
 
 ## Historial de versiones
 
+- **0.11.1** — Autoría a nombre de Donas Ingenieros (30 de noviembre de 2026).
 - **0.11.0** — Versión incorporada al repositorio (30 de noviembre de 2026):
   capas del modelo con nombres en español y panel «Edificio» con capas y
   plantas visibles. Las versiones anteriores no tienen historial registrado.
@@ -67,4 +68,4 @@ y añade aquí su descripción.
 
 ## Licencia
 
-GPL-3.0-or-later. © 2026 José María Martín García-Donas (Donas Ingenieros).
+GPL-3.0-or-later. © 2026 Donas Ingenieros.

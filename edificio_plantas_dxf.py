@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Edificio desde plantas DXF — extensión de IngeTrazo
-# (c) 2026 Donas Ingenieros (José María Martín García-Donas), con ayuda de Claude.
+# (c) 2026 Donas Ingenieros, con ayuda de Claude.
 """Edificio desde plantas DXF.
 
 Genera el modelo 3D de un edificio a partir de UN archivo DXF en el que cada
@@ -104,7 +104,7 @@ from pathlib import Path
 log = logging.getLogger("ingetrazo.plugins.edificio_plantas_dxf")
 
 KEY = "edificio_plantas_dxf"   # fija: no depende del nombre del archivo (que lleva la versión)
-VERSION = "0.11.0"
+VERSION = "0.11.1"
 
 
 # ---------------------------------------------------------------- idioma
